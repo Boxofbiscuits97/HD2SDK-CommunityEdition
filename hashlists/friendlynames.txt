@@ -56782,7 +56782,6 @@
 5800473766194567356 packages/generated/armor_kits/standard_cape_07
 5351888292742668373 packages/generated/armor_kits/super_warbond_spec_ops_1
 5239304984531741796 packages/generated/armor_kits/tutorial_cape_01
-6942243091397828843 packages/generated/armor_kits/yd8stx402
 16270955562791694739 packages/generated/deltas/45degree_verticalgrip
 17826733738051909143 packages/generated/deltas/advanced_angledforegrip
 13331364407299919259 packages/generated/deltas/advanced_verticalgrip

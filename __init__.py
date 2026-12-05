@@ -275,7 +275,7 @@ def CheckAddonUpToDate():
         
 def UpdateArchiveHashes():
     try:
-        req = requests.get(Global_archieHashLink)
+        req = requests.get(Global_archieHashLink, timeout=5)
         req.raise_for_status()  # Check if the request is successful.
         if req.status_code == requests.codes.ok:
             file = open(Global_archivehashpath, "w")
@@ -290,7 +290,7 @@ def UpdateArchiveHashes():
 
 def UpdateFriendlyNames():
     try:
-        req = requests.get(Global_friendlyNameLink)
+        req = requests.get(Global_friendlyNameLink, timeout=5)
         req.raise_for_status()  # Check if the request is successful.
         if req.status_code == requests.codes.ok:
             file = open(Global_friendlynamespath, "w")

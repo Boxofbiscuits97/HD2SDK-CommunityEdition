@@ -89,6 +89,8 @@
         "40faf112f20318ea": "PH-9 Predator",
         "d8cd425483086455": "PH-56 Jaguar",
         "aac562a77d283684": "PH-202 Twigsnapper",
+        "7199e510dc72bc54": "PS-01 Interplanetary Soldier",
+        "78a6fcad5c8857b8": "PS-26 Death Commando",
         "f50c7fd427839c47": "RE-824 Bearer of the Standard",
         "39fe1f0308f4514a": "RE-1861 Parade Commander",
         "d923906f8b815987": "RE-2310 Honorary Guard",
@@ -216,6 +218,8 @@
         "f0daae91a2027fd7": "PH-9 Predator",
         "5c82005edd85558c": "PH-56 Jaguar",
         "0c7ecd8156d49fe9": "PH-202 Twigsnapper",
+        "7199e510dc72bc54": "PS-01 Interplanetary Soldier",
+        "78a6fcad5c8857b8": "PS-26 Death Commando",
         "94b8a07a98780017": "RE-824 Bearer of the Standard",
         "2fb07d7a9b9252aa": "RE-1861 Parade Commander",
         "b4d15b145b3f7677": "RE-2310 Honorary Guard",
@@ -351,7 +355,9 @@
 		"57fd78ec1eb92f4f": "Tread of Liberty",
         "59741a3fec22cb1b": "Mimetic Mesh",
         "8f421f355825dea2": "Boundary Banker",
-        "02eac34262d9b396": "Arctic Decree"
+        "02eac34262d9b396": "Arctic Decree",
+        "45d9d8fa310f7a79": "Conqueror's Mantle",
+        "d56b4f20c6a02ea7": "Herald of Death"
     },
 
     "Icons": { 
@@ -478,7 +484,9 @@
 		"094394c2a2c22f36": "Scout Strider",
 		"063a5b895ed482e6": "Shredder Tank",
 		"77b1dfa352e8cbed": "Trooper",
-		"031c90406564341b": "War Strider"
+		"031c90406564341b": "War Strider",
+        "86a337a78e6142fe": "Siege Cruiser",
+        "5032d2c9c853206c": "Fleet Carrier"
 	  },
 	"Automaton: Jet Brigade": {
 		"387a99b22d643bb1": "Assault Raider",
@@ -498,8 +506,12 @@
 	  },
 	"Automaton: Cyborg Legion": {
 		"5e47518596f8175d": "Cyborgs",
-		"b9a08b6ab841d83e": "Vox Engine"
+		"b9a08b6ab841d83e": "Vox Engine",
+        "4f1d7a97b6d9ddb1": "Cyborg Hound"
 	  },
+    "Automaton: Botnet Quadron": {
+        "115805848b89dd3b": "Autonomous Strafer"
+    },
     
     "Terminid": {
         "855b36a0321f7106": "Bile Spewer",
@@ -641,6 +653,7 @@
 
     "Energy-Based": {
         "55938279f6ef8664": "ARC-12 Blitzer",
+        "d78fcb83eaf1913c": "CE-96 Lasgun",
         "3a49b4448eaa94fe": "LAS-5 Scythe",
 		"28569b6c8c641298": "LAS-12 Sai",
         "f79b65e482594bef": "LAS-13 Trident",
@@ -680,6 +693,7 @@
         "39ddd2e6f131c873": "CQC-20 Breaching Hammer",
         "f3c65eaab75f1fc2": "CQC-30 Stun Baton",
         "f5014993c8402d87": "CQC-42 Machete",
+        "fd39727135352949": "CQC-63 Crysknife",
         "49de16e1343250e4": "CQC-73 Entrenchment Tool"
     },
 
@@ -699,9 +713,11 @@
         "a193a00ce4bbd529": "AMW-20 Apex",
         "ea6967f8565a2d76": "APW-1 Anti-Materiel Rifle",
         "2a9fb8f5d0576eae": "ARC-3 Arc Thrower",
+        "56a8b880459834b5": "BOM-30 Stone Burner",
         "df16f5c644edc2b1": "B/FLAM-80 Cremator",
         "c40e3b3fa79052ec": "CQC-1 One True Flag",
         "eeebc5fd26fe0f40": "CQC-9 Defoliation Tool",
+        "f95c863172fa4e91": "DI-2 Shield Piercer",
         "de96cd7cc69628bc": "EAT-17 Expendable Anti-Tank",
         "fde8230c79315087": "EAT-411 Leveller",
         "5d68e55823acd1bf": "EAT-700 Expendable Napalm",

@@ -177,6 +177,22 @@ TextureTypeLookup = {
         "Primary LUT", 
         "",
     ),
+    "weaponlut": (
+        "Cammo Array",
+        "",
+        "Pattern LUT", 
+        "Normal", 
+        "",
+        "",
+        "Pattern Mask Array",
+        "ID Mask Array",
+        "",
+        "Decal",
+        "Lens Cutout Texture",
+        "Primary LUT",
+        "",
+        "",
+    ),
     "alphaclip": (
         "Normal/AO/Roughness",
         "Alpha Mask",
@@ -222,6 +238,7 @@ Global_Materials = (
         ("basic", "Basic", "A basic material with a color, normal, and PBR map. Sourced from a trash bag prop"),
         ("emissive", "Emissive", "A basic material with a color, normal, and emission map. Sourced from a vending machine"),
         ("armorlut", "Armor LUT", "An advanced material using multiple mask textures and LUTs to texture the mesh only advanced users should be using this. Sourced from the TR-8 shoulderpad"),
+        ("weaponlut", "Weapon LUT", "An advanced material using multiple mask textures and LUTs to texture the mesh only advanced users should be using this. Sourced from the AR-23 Liberator"),
         ("scope", "Scope", "A material used for scopes, with a color, normal, and metallic/roughness/AO map. Sourced from a leftover scope material")
     )
     

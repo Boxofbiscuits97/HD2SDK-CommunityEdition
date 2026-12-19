@@ -180,6 +180,7 @@ TextureTypeLookup = {
     "weaponlut": (
         "Cammo Array",
         "",
+        "",
         "Pattern LUT", 
         "Normal", 
         "",
@@ -190,7 +191,6 @@ TextureTypeLookup = {
         "Decal",
         "Lens Cutout Texture",
         "Primary LUT",
-        "",
         "",
     ),
     "alphaclip": (
